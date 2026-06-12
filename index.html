@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlew - Manajemen Tugas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header Aplikasi -->
+    <header class="app-header">
+      <h1 class="app-title">TaskFlew</h1>
+      <span class="task-counter" id="taskCounter">0 tugas</span>
+    </header>
+
+    <!-- Form Tambah Tugas -->
+    <div class="input-area">
+      <input
+        type="text"
+        id="taskInput"
+        class="task-input"
+        placeholder="Tambah tugas baru..."
+        maxlength="100"
+      />
+      <button class="btn-add" id="btnAdd">Tambah</button>
+    </div>
+
+    <!-- Filter Tugas -->
+    <div class="filter-area">
+      <button class="btn-filter active" data-filter="all">Semua</button>
+      <button class="btn-filter" data-filter="active">Aktif</button>
+      <button class="btn-filter" data-filter="done">Selesai</button>
+    </div>
+
+    <!-- Daftar Tugas -->
+    <ul class="task-list" id="taskList">
+      <!-- Diisi oleh JavaScript -->
+    </ul>
+
+    <!-- Footer Aksi -->
+    <div class="app-footer">
+      <span class="footer-info" id="footerInfo">0 dari 0 selesai</span>
+      <button class="btn-clear" id="btnClear">Hapus Selesai</button>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
